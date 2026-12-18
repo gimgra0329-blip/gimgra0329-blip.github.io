@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김현상 · HYEONSANG KIM — Actor</title>
+<meta name="description" content="배우 김현상. 1983년생, 늦게 시작한 배우. 필모그래피와 캐스팅·협업 문의, 그리고 배우를 위한 대사 암기 타자 놀이.">
+<meta name="theme-color" content="#0b0c0f">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="김현상">
+<meta property="og:title" content="김현상 · HYEONSANG KIM — Actor">
+<meta property="og:description" content="1983년생 · 늦게 시작한 배우. 필모그래피와 캐스팅·협업 문의, 그리고 배우를 위한 대사 암기 타자 놀이.">
+<meta property="og:url" content="https://gimgra0329-blip.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="김현상 · HYEONSANG KIM — Actor">
+<meta name="twitter:description" content="1983년생 · 늦게 시작한 배우. 필모그래피와 캐스팅·협업 문의, 그리고 배우를 위한 대사 암기 타자 놀이.">
+<style>
+  :root{
+    --bg:#0b0c0f;
+    --bg-2:#0e1014;
+    --line:rgba(255,255,255,.08);
+    --line-strong:rgba(255,255,255,.17);
+    --ink:#f5f6f8;
+    --ink-soft:rgba(245,246,248,.74);
+    --muted:#8b909c;
+    --muted-2:#666b76;
+    --accent:#e9c883;
+    --accent-deep:#c79c4e;
+    --radius:24px;
+    --pad:26px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    letter-spacing:-0.01em;
+  }
+  /* 은은한 필름 조명 */
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    background:
+      radial-gradient(60% 45% at 12% -8%, rgba(233,200,131,.11), transparent 62%),
+      radial-gradient(55% 40% at 92% 0%, rgba(110,140,255,.09), transparent 60%),
+      radial-gradient(80% 60% at 50% 118%, rgba(233,200,131,.06), transparent 65%),
+      linear-gradient(180deg, #0e1014 0%, #0b0c0f 42%, #0a0b0e 100%);
+  }
+  body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    opacity:.5;
+    background:
+      linear-gradient(180deg, rgba(0,0,0,.55) 0%, transparent 18%, transparent 82%, rgba(0,0,0,.6) 100%);
+  }
+
+  .wrap{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:1080px;
+    margin:0 auto;
+    padding:clamp(20px,5vw,56px) clamp(16px,4vw,40px) clamp(40px,7vw,80px);
+  }
+
+  .bento{
+    display:grid;
+    gap:clamp(12px,1.6vw,18px);
+    grid-template-columns:1fr;
+    grid-template-areas:
+      "hero"
+      "type"
+      "film"
+      "contact"
+      "note";
+  }
+
+  .tile{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    background:linear-gradient(168deg, rgba(255,255,255,.062) 0%, rgba(255,255,255,.022) 40%, rgba(255,255,255,.012) 100%);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:var(--pad);
+    overflow:hidden;
+    isolation:isolate;
+    box-shadow:0 1px 0 rgba(255,255,255,.045) inset, 0 18px 40px -32px rgba(0,0,0,.9);
+    transition:transform .5s var(--ease), border-color .5s var(--ease), box-shadow .5s var(--ease);
+  }
+  /* 상단 하이라이트 */
+  .tile::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:radial-gradient(130% 70% at 50% -25%, rgba(255,255,255,.10), transparent 62%);
+    pointer-events:none;
+  }
+  /* 호버 글로우 */
+  .tile::after{
+    content:"";
+    position:absolute;
+    inset:-45%;
+    z-index:-1;
+    background:radial-gradient(42% 42% at 50% 50%, rgba(233,200,131,.16), transparent 70%);
+    opacity:0;
+    transition:opacity .55s var(--ease);
+    pointer-events:none;
+  }
+  @media (hover:hover) and (pointer:fine){
+    .tile:hover{
+      transform:translateY(-5px);
+      border-color:var(--line-strong);
+      box-shadow:0 1px 0 rgba(255,255,255,.07) inset, 0 34px 70px -34px rgba(0,0,0,.98), 0 0 0 1px rgba(233,200,131,.05);
+    }
+    .tile:hover::after{opacity:1;}
+  }
+  .tile:focus-within{border-color:var(--line-strong);}
+
+  /* ---------- 공통 타이포 ---------- */
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin:0 0 14px;
+  }
+  .eyebrow .dot{
+    width:5px;height:5px;border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 10px rgba(233,200,131,.8);
+    flex:none;
+  }
+  .mono{
+    font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    letter-spacing:.02em;
+  }
+
+  /* ---------- 히어로 ---------- */
+  .hero{grid-area:hero; justify-content:space-between; min-height:clamp(240px,34vw,300px); padding:clamp(24px,3.4vw,36px);}
+  .hero .top{display:flex; align-items:flex-start; justify-content:space-between; gap:20px;}
+  .monogram{
+    width:54px;height:54px;flex:none;
+    border-radius:17px;
+    display:grid;place-items:center;
+    font-size:19px;font-weight:800;letter-spacing:-.03em;
+    color:#1a1509;
+    background:linear-gradient(150deg,#f4dca6 0%,var(--accent) 45%,var(--accent-deep) 100%);
+    box-shadow:0 10px 26px -12px rgba(233,200,131,.55), 0 1px 0 rgba(255,255,255,.5) inset;
+  }
+  .reel{
+    display:flex;gap:5px;align-items:center;opacity:.5;
+  }
+  .reel i{display:block;width:7px;height:7px;border-radius:2px;background:rgba(255,255,255,.5);}
+  .reel i:nth-child(2n){background:rgba(255,255,255,.22);}
+
+  .name{
+    margin:22px 0 0;
+    font-size:clamp(40px,8.6vw,66px);
+    line-height:.98;
+    font-weight:800;
+    letter-spacing:-.045em;
+    background:linear-gradient(175deg,#ffffff 12%,rgba(255,255,255,.78) 70%,rgba(255,255,255,.58) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .name-en{
+    margin:14px 0 0;
+    font-size:clamp(9.5px,1.4vw,11.5px);
+    font-weight:600;
+    letter-spacing:.36em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.46);
+  }
+  .tagline{
+    margin:clamp(16px,3vw,24px) 0 0;
+    font-size:clamp(14px,2vw,16px);
+    line-height:1.65;
+    color:var(--ink-soft);
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+  .tag{
+    font-size:11.5px;font-weight:600;letter-spacing:.06em;
+    padding:6px 12px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.12);
+    background:rgba(255,255,255,.045);
+    color:rgba(255,255,255,.72);
+  }
+  .tag.accent{
+    border-color:rgba(233,200,131,.32);
+    background:rgba(233,200,131,.10);
+    color:#f0d9a8;
+  }
+
+  /* ---------- 대사 암기 타자 놀이 ---------- */
+  .type{
+    grid-area:type;
+    padding:clamp(26px,3.6vw,36px);
+    background:
+      radial-gradient(120% 110% at 100% 0%, rgba(233,200,131,.13), transparent 58%),
+      linear-gradient(168deg, rgba(255,255,255,.075) 0%, rgba(255,255,255,.022) 46%, rgba(255,255,255,.012) 100%);
+    border-color:rgba(233,200,131,.20);
+  }
+  .type .badge{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:#f0d9a8;
+    border:1px solid rgba(233,200,131,.30);
+    background:rgba(233,200,131,.10);
+    padding:5px 10px;border-radius:999px;
+  }
+  .type h2{
+    margin:18px 0 0;
+    font-size:clamp(22px,3.6vw,30px);
+    line-height:1.28;
+    font-weight:800;
+    letter-spacing:-.03em;
+    color:#fff;
+    word-break:keep-all;
+  }
+  .type p{
+    margin:12px 0 0;
+    font-size:clamp(13.5px,1.9vw,15px);
+    line-height:1.7;
+    color:var(--ink-soft);
+    max-width:44ch;
+    word-break:keep-all;
+  }
+  .keys{display:flex;gap:6px;margin:20px 0 0;}
+  .keys span{
+    width:27px;height:27px;
+    display:grid;place-items:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:11px;font-weight:600;
+    color:rgba(255,255,255,.55);
+    background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.11);
+    border-radius:7px;
+    box-shadow:0 2px 0 rgba(0,0,0,.55);
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:13px 20px;
+    border-radius:13px;
+    font-size:14px;font-weight:700;letter-spacing:-.01em;
+    text-decoration:none;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition:transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease);
+    -webkit-tap-highlight-color:transparent;
+    font-family:inherit;
+    min-height:46px;
+  }
+  .btn-primary{
+    color:#161206;
+    background:linear-gradient(155deg,#f6e3b6 0%,var(--accent) 40%,var(--accent-deep) 100%);
+    box-shadow:0 14px 32px -16px rgba(233,200,131,.62), 0 1px 0 rgba(255,255,255,.6) inset;
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 40px -16px rgba(233,200,131,.72), 0 1px 0 rgba(255,255,255,.7) inset;}
+  .btn-ghost{
+    color:rgba(255,255,255,.86);
+    background:rgba(255,255,255,.055);
+    border-color:rgba(255,255,255,.14);
+  }
+  .btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.24);}
+  .btn:active{transform:translateY(0) scale(.985);}
+  .btn:focus-visible{outline:2px solid rgba(233,200,131,.75);outline-offset:3px;}
+
+  /* ---------- 필모그래피 ---------- */
+  .film{grid-area:film;}
+  .film-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;}
+  .film-list li{
+    display:flex;align-items:center;gap:12px;
+    padding:13px 14px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.07);
+    background:rgba(255,255,255,.025);
+    transition:border-color .4s var(--ease), background .4s var(--ease);
+  }
+  .film-list li:hover{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.05);}
+  .film-list .idx{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:10.5px;
+    color:var(--muted-2);
+    letter-spacing:.06em;
+  }
+  .film-list .title{
+    flex:1 1 auto;
+    font-size:14px;
+    font-weight:650;
+    line-height:1.4;
+    color:rgba(255,255,255,.93);
+    word-break:keep-all;
+  }
+  .film-list .title small{display:block;margin-top:3px;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:0;word-break:keep-all;}
+  .chip{
+    flex:none;
+    font-size:10px;font-weight:700;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;
+    border:1px solid rgba(255,255,255,.12);
+    color:rgba(255,255,255,.6);
+    background:rgba(255,255,255,.04);
+    white-space:nowrap;
+  }
+  .chip.muted{color:var(--muted-2);border-color:rgba(255,255,255,.08);}
+
+  /* ---------- 컨택트 ---------- */
+  .contact{grid-area:contact;}
+  .mail{
+    display:block;
+    margin:2px 0 0;
+    font-size:clamp(15px,2.1vw,17.5px);
+    font-weight:700;
+    letter-spacing:-.015em;
+    color:#fff;
+    text-decoration:none;
+    word-break:break-all;
+    line-height:1.4;
+    transition:color .3s var(--ease);
+  }
+  .mail:hover{color:var(--accent);}
+  .mail::after{
+    content:"↗";
+    display:inline-block;
+    margin-left:6px;
+    font-size:.85em;
+    color:var(--muted);
+    transition:transform .3s var(--ease), color .3s var(--ease);
+  }
+  .mail:hover::after{transform:translate(2px,-2px);color:var(--accent);}
+  .contact .hint{
+    margin:10px 0 0;
+    font-size:12px;
+    line-height:1.6;
+    color:var(--muted);
+    word-break:keep-all;
+  }
+  .copy-row{display:flex;align-items:center;gap:10px;margin-top:20px;}
+  .copy-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 15px;
+    border-radius:11px;
+    font-size:12.5px;font-weight:700;
+    color:rgba(255,255,255,.85);
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.13);
+    cursor:pointer;
+    font-family:inherit;
+    transition:background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease), transform .3s var(--ease);
+    -webkit-tap-highlight-color:transparent;
+    min-height:42px;
+  }
+  .copy-btn:hover{background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.24);transform:translateY(-1px);}
+  .copy-btn:focus-visible{outline:2px solid rgba(233,200,131,.75);outline-offset:3px;}
+  .copy-btn[data-state="done"]{color:#f0d9a8;border-color:rgba(233,200,131,.42);background:rgba(233,200,131,.12);}
+  .copy-btn svg{width:14px;height:14px;flex:none;}
+
+  /* ---------- 배우 노트 ---------- */
+  .note{
+    grid-area:note;
+    justify-content:center;
+    min-height:150px;
+    background:
+      radial-gradient(90% 140% at 88% 10%, rgba(233,200,131,.10), transparent 60%),
+      linear-gradient(168deg, rgba(255,255,255,.055) 0%, rgba(255,255,255,.018) 60%, rgba(255,255,255,.010) 100%);
+  }
+  .quote{
+    margin:0;
+    position:relative;
+    padding-left:clamp(34px,4vw,46px);
+  }
+  .quote::before{
+    content:"“";
+    position:absolute;
+    left:-2px;top:-14px;
+    font-size:clamp(46px,7vw,62px);
+    line-height:1;
+    color:rgba(233,200,131,.30);
+    font-family:Georgia,"Times New Roman",serif;
+  }
+  .quote p{
+    margin:0;
+    font-size:clamp(16px,2.6vw,21px);
+    line-height:1.62;
+    font-weight:600;
+    letter-spacing:-.02em;
+    color:rgba(255,255,255,.92);
+    word-break:keep-all;
+  }
+  .quote footer{
+    margin-top:10px;
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- 푸터 ---------- */
+  .foot{
+    margin-top:clamp(22px,3.5vw,34px);
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.26);
+  }
+  .foot .line{flex:1 1 auto;min-width:24px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.14),transparent);}
+
+  /* ---------- 토스트 ---------- */
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:calc(26px + env(safe-area-inset-bottom,0px));
+    transform:translate(-50%,14px);
+    z-index:50;
+    display:flex;align-items:center;gap:8px;
+    padding:11px 18px;
+    border-radius:999px;
+    font-size:13px;font-weight:600;
+    color:#f4f0e4;
+    background:rgba(24,24,26,.92);
+    border:1px solid rgba(233,200,131,.30);
+    box-shadow:0 20px 44px -18px rgba(0,0,0,.95);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .35s var(--ease), transform .35s var(--ease);
+    max-width:calc(100vw - 40px);
+    text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .toast::before{
+    content:"";
+    width:6px;height:6px;border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 10px rgba(233,200,131,.9);
+    flex:none;
+  }
+
+  /* ---------- 반응형 ---------- */
+  @media (min-width:640px){
+    .bento{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      grid-template-areas:
+        "hero hero"
+        "type type"
+        "film contact"
+        "note note";
+    }
+  }
+  @media (min-width:900px){
+    .bento{
+      grid-template-columns:repeat(12,minmax(0,1fr));
+      grid-template-areas:
+        "hero hero hero hero hero hero hero contact contact contact contact contact"
+        "type type type type type type type type film film film film"
+        "note note note note note note note note note note note note";
+    }
+    .hero{min-height:0;}
+    .film,.contact{min-height:100%;}
+  }
+  @media (max-width:400px){
+    :root{--pad:22px;}
+    .actions .btn{flex:1 1 100%;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{transition-duration:.001ms !important;animation-duration:.001ms !important;}
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <div class="bento">
+
+    <!-- 프로필 -->
+    <section class="tile hero" aria-label="프로필">
+      <div class="top">
+        <div class="monogram" aria-hidden="true">현</div>
+        <div class="reel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div>
+        <h1 class="name">김현상</h1>
+        <p class="name-en">Hyeonsang&nbsp;Kim</p>
+        <p class="tagline">1983년생 · 늦게 시작한 배우</p>
+        <div class="tags">
+          <span class="tag accent">Actor</span>
+          <span class="tag">Seoul</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 핵심 도구 -->
+    <section class="tile type" aria-labelledby="typeTitle">
+      <div>
+        <span class="badge">Free · Web · Offline</span>
+      </div>
+      <h2 id="typeTitle">⌨️ 배우를 위한 대사 암기 타자 놀이</h2>
+      <p>한메타자처럼 손으로 치면서 외우는 무료 웹 대사 암기 연습기</p>
+      <div class="keys" aria-hidden="true">
+        <span>A</span><span>C</span><span>T</span><span>O</span><span>R</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://gimgra0329-blip.github.io/actor-line-typing/">바로 연습하기 →</a>
+        <a class="btn btn-ghost" href="https://gimgra0329-blip.github.io/actor-line-typing/배우를_위한_대사_암기_타자_놀이.html">📥 오프라인 파일 받기</a>
+      </div>
+    </section>
+
+    <!-- 필모그래피 -->
+    <section class="tile film" aria-labelledby="filmTitle">
+      <p class="eyebrow" id="filmTitle"><span class="dot"></span>🎬 Filmography</p>
+      <ul class="film-list">
+        <li>
+          <span class="idx mono">01</span>
+          <span class="title">커피느와르:블랙브라운</span>
+          <span class="chip">장편</span>
+        </li>
+        <li>
+          <span class="idx mono">02</span>
+          <span class="title">외 상업영화 <small>미공개 작품</small></span>
+          <span class="chip muted">비공개</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 컨택트 -->
+    <section class="tile contact" aria-labelledby="contactTitle">
+      <p class="eyebrow" id="contactTitle"><span class="dot"></span>📩 Contact</p>
+      <a class="mail" href="mailto:hyeonsangxo@gmail.com?subject=%EC%BA%90%EC%8A%A4%ED%8C%85%20%C2%B7%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">hyeonsangxo@gmail.com</a>
+      <p class="hint">캐스팅·협업 문의는 이 메일로 보내 주세요.</p>
+      <div class="copy-row">
+        <button class="copy-btn" id="copyBtn" type="button" aria-describedby="contactTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="11" height="11" rx="2.4"></rect>
+            <path d="M15 5.6A2.6 2.6 0 0 0 12.4 3H6.6A2.6 2.6 0 0 0 4 5.6v5.8A2.6 2.6 0 0 0 6.6 14"></path>
+          </svg>
+          <span class="copy-label">이메일 복사</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 배우 노트 -->
+    <section class="tile note" aria-labelledby="noteTitle">
+      <p class="eyebrow" id="noteTitle"><span class="dot"></span>🎭 Acting Note</p>
+      <blockquote class="quote">
+        <p>눈으로 외우지 않고 몸과 호흡으로 새기는 연습 기록</p>
+        <footer>Hyeonsang Kim</footer>
+      </blockquote>
+    </section>
+
+  </div>
+
+  <div class="foot" aria-hidden="true">
+    <span>Hyeonsang Kim</span>
+    <span class="line"></span>
+    <span>Actor · Seoul</span>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">이메일 주소를 복사했어요</div>
+
+<script>
+(function () {
+  var EMAIL = "hyeonsangxo@gmail.com";
+  var btn = document.getElementById("copyBtn");
+  var toast = document.getElementById("toast");
+  var label = btn ? btn.querySelector(".copy-label") : null;
+  var toastTimer = null;
+  var resetTimer = null;
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  function legacyCopy() {
+    var ta = document.createElement("textarea");
+    ta.value = EMAIL;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, EMAIL.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function markDone() {
+    if (label) label.textContent = "복사 완료";
+    if (btn) btn.setAttribute("data-state", "done");
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(function () {
+      if (label) label.textContent = "이메일 복사";
+      if (btn) btn.removeAttribute("data-state");
+    }, 2400);
+  }
+
+  if (btn) {
+    btn.addEventListener("click", function () {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(EMAIL).then(function () {
+          showToast(EMAIL + " 복사했어요");
+          markDone();
+        }).catch(function () {
+          if (legacyCopy()) { showToast(EMAIL + " 복사했어요"); markDone(); }
+          else { showToast("복사가 안 되면 주소를 길게 눌러 선택해 주세요"); }
+        });
+      } else {
+        if (legacyCopy()) { showToast(EMAIL + " 복사했어요"); markDone(); }
+        else { showToast("복사가 안 되면 주소를 길게 눌러 선택해 주세요"); }
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
