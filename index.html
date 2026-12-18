@@ -291,10 +291,10 @@
 
   /* ---------- 필모그래피 ---------- */
   .film{grid-area:film;}
-  .film-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;flex:1 1 auto;}
+  .film-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:12px;flex:1 1 auto;}
   .film-list li{
-    flex:1 1 auto;
     display:flex;align-items:center;gap:12px;
+    min-height:62px;
     padding:13px 14px;
     border-radius:14px;
     border:1px solid rgba(255,255,255,.07);
@@ -331,6 +331,13 @@
 
   /* ---------- 컨택트 ---------- */
   .contact{grid-area:contact;}
+  .cbody{
+    flex:1 1 auto;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-bottom:4px;
+  }
   .mail{
     display:block;
     margin:2px 0 0;
@@ -360,7 +367,7 @@
     color:var(--muted);
     word-break:keep-all;
   }
-  .copy-row{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:20px;}
+  .copy-row{display:flex;align-items:center;gap:10px;margin-top:22px;}
   .copy-btn{
     display:inline-flex;align-items:center;gap:8px;
     padding:10px 15px;
@@ -560,16 +567,18 @@
     <!-- 컨택트 -->
     <section class="tile contact" aria-labelledby="contactTitle">
       <p class="eyebrow" id="contactTitle"><span class="dot"></span>📩 Contact</p>
-      <a class="mail" href="mailto:hyeonsangxo@gmail.com?subject=%EC%BA%90%EC%8A%A4%ED%8C%85%20%C2%B7%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">hyeonsangxo@gmail.com</a>
-      <p class="hint">캐스팅·협업 문의는 이 메일로 보내 주세요.</p>
-      <div class="copy-row">
-        <button class="copy-btn" id="copyBtn" type="button" aria-describedby="contactTitle">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="9" y="9" width="11" height="11" rx="2.4"></rect>
-            <path d="M15 5.6A2.6 2.6 0 0 0 12.4 3H6.6A2.6 2.6 0 0 0 4 5.6v5.8A2.6 2.6 0 0 0 6.6 14"></path>
-          </svg>
-          <span class="copy-label">이메일 복사</span>
-        </button>
+      <div class="cbody">
+        <a class="mail" href="mailto:hyeonsangxo@gmail.com?subject=%EC%BA%90%EC%8A%A4%ED%8C%85%20%C2%B7%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">hyeonsangxo@gmail.com</a>
+        <p class="hint">캐스팅·협업 문의는 이 메일로 보내 주세요.</p>
+        <div class="copy-row">
+          <button class="copy-btn" id="copyBtn" type="button" aria-describedby="contactTitle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="11" height="11" rx="2.4"></rect>
+              <path d="M15 5.6A2.6 2.6 0 0 0 12.4 3H6.6A2.6 2.6 0 0 0 4 5.6v5.8A2.6 2.6 0 0 0 6.6 14"></path>
+            </svg>
+            <span class="copy-label">이메일 복사</span>
+          </button>
+        </div>
       </div>
     </section>
 
