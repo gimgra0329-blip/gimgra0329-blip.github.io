@@ -543,7 +543,7 @@
       </div>
       <div class="actions">
         <a class="btn btn-primary" href="https://gimgra0329-blip.github.io/actor-line-typing/">바로 연습하기 →</a>
-        <a class="btn btn-ghost" href="https://gimgra0329-blip.github.io/actor-line-typing/배우를_위한_대사_암기_타자_놀이.html">📥 오프라인 파일 받기</a>
+        <a class="btn btn-ghost" id="offlineBtn" href="/actor-line-typing/배우를_위한_대사_암기_타자_놀이.html" download="배우를_위한_대사_암기_타자_놀이.html" rel="noopener">📥 오프라인 파일 받기</a>
       </div>
     </section>
 
@@ -558,7 +558,7 @@
         </li>
         <li>
           <span class="idx mono">02</span>
-          <span class="title">사돈의 팔촌 <small>2016</small></span>
+          <span class="title">사돈의 팔촌 <small>2017</small></span>
           <span class="chip">장편</span>
         </li>
         <li>
@@ -667,6 +667,43 @@
         if (legacyCopy()) { showToast(EMAIL + " 복사했어요"); markDone(); }
         else { showToast("복사가 안 되면 주소를 길게 눌러 선택해 주세요"); }
       }
+    });
+  }
+
+  /* ---------- 오프라인 파일 즉시 다운로드 ---------- */
+  var offlineBtn = document.getElementById("offlineBtn");
+  if (offlineBtn) {
+    offlineBtn.addEventListener("click", function (e) {
+      if (!window.fetch || !window.Blob || !window.URL || !URL.createObjectURL) return;
+      e.preventDefault();
+      var href = offlineBtn.getAttribute("href");
+      var fileName = offlineBtn.getAttribute("download") || "배우를_위한_대사_암기_타자_놀이.html";
+      showToast("오프라인 파일을 내려받는 중이에요");
+      fetch(href, { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.arrayBuffer();
+        })
+        .then(function (buf) {
+          var blob = new Blob([buf], { type: "application/octet-stream" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = fileName;
+          a.rel = "noopener";
+          a.style.display = "none";
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(function () {
+            if (a.parentNode) a.parentNode.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 2000);
+          showToast(fileName + " 다운로드 시작");
+        })
+        .catch(function () {
+          /* fetch 실패 시에만 링크 이동으로 대체 */
+          window.location.href = href;
+        });
     });
   }
 })();
