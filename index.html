@@ -13,7 +13,13 @@
 <meta property="og:description" content="1983년생 · 늦게 시작한 배우. 필모그래피와 캐스팅·협업 문의, 그리고 배우를 위한 대사 암기 타자 놀이.">
 <meta property="og:url" content="https://gimgra0329-blip.github.io/">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://gimgra0329-blip.github.io/assets/profile.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="배우 김현상">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gimgra0329-blip.github.io/assets/profile.jpg">
+<meta name="twitter:image:alt" content="배우 김현상">
 <meta name="twitter:title" content="김현상 · HYEONSANG KIM — Actor">
 <meta name="twitter:description" content="1983년생 · 늦게 시작한 배우. 필모그래피와 캐스팅·협업 문의, 그리고 배우를 위한 대사 암기 타자 놀이.">
 <style>
@@ -162,11 +168,12 @@
   .monogram{
     width:54px;height:54px;flex:none;
     border-radius:17px;
-    display:grid;place-items:center;
-    font-size:19px;font-weight:800;letter-spacing:-.03em;
-    color:#1a1509;
-    background:linear-gradient(150deg,#f4dca6 0%,var(--accent) 45%,var(--accent-deep) 100%);
-    box-shadow:0 10px 26px -12px rgba(233,200,131,.55), 0 1px 0 rgba(255,255,255,.5) inset;
+    display:block;
+    object-fit:cover;
+    object-position:center 30%;
+    background:#1a1509;
+    border:1px solid rgba(233,200,131,.35);
+    box-shadow:0 10px 26px -12px rgba(233,200,131,.55), 0 1px 0 rgba(255,255,255,.25) inset;
   }
   .reel{
     display:flex;gap:5px;align-items:center;opacity:.5;
@@ -516,7 +523,7 @@
     <!-- 프로필 -->
     <section class="tile hero" aria-label="프로필">
       <div class="top">
-        <div class="monogram" aria-hidden="true">현</div>
+        <img class="monogram" src="./assets/profile.jpg" alt="배우 김현상" width="54" height="54" decoding="async">
         <div class="reel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       </div>
 
